@@ -21,9 +21,9 @@ Both the above kinds of words can be represented by the dot notation. Some resol
 
 3. 2 or more words seperated by dots can create a a Cue for the word at the end but one of the sequence. The whole sequence is called a flow .
 
-3 A flow results in a resolution placed on the rigjht of the equal sign. the Sydney.west.20k.Paramatta.riverside =way to happy circus.
+4. A flow results in a resolution placed on the rigjht of the equal sign. the Sydney.west.20k.Paramatta.riverside =way to happy circus.
 
-4. a sequence of dot operation creates a flow  and give the result on the right as a resolution . In the Algebra only flows that are  equal to a resolution on the right are  taken as a valid flow.
+5. A sequence of dot operation creates a flow  and give the result on the right as a resolution . In the Algebra only flows that are  equal to a resolution on the right are  taken as a valid flow.
 
 5.Any cue represents a set of words at the end of a sequence of words. Two cues may have same set of words. a cue's schildren can not be a cue with any words common in the first cue. This last rule ensures any cue is reachable through a unique sequence of words 
 
