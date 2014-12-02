@@ -49,6 +49,6 @@ The aim of this project is to provide the resources to extend this algebra of wo
 
 Any cue represents a sequence of words. two cues may have same set of words. a cue's schildren can not be a cue with any words common in the first cue;
 
-The sresolution can be used as a regular word in the left operations  and thus the algebra creates all the resolutions in the domain or subject matter.
+The resolution can be used as a regular word in the left operations  and thus the algebra creates all the resolutions in the domain or subject matter.
 
  
