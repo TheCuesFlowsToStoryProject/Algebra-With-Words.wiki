@@ -1,5 +1,5 @@
 Welcome to the Algebra-With-Words wiki! This wiki holds the ideas that drives the project TheCuesFlowsToStoryProject.
-**The deliverables in this project are **
+The deliverables in this project are :
 
 ***
 
