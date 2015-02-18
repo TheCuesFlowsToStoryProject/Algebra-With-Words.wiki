@@ -29,7 +29,7 @@ Both the above kinds of words can be represented by the dot notation. Some resol
 
 6. In a cue some words are reserved eg 'value','function' are two words within a cue,'value'  carries the value of the cue word, and word 'function'  holds a function  that can modiy only words within that cue.
 
- 
+ The above rule esssentialy defines a language based on a dictionary of Cues I refer to as UCL [Unified Context Language ] .
 
 In project TheCuesFlowStory we develop an algera supported by java scripts to create domains and systems where words interact to give all  structures and  resolutions for the domain and hold the relationship of the words in the domainas described by the above rules. The project will also develop a C++ library that can hold the infrastructure that will allow any programming language be used to wite those functions within a cue and coexist in the domain interaction.
 
@@ -47,7 +47,7 @@ Once we recognize these two senses carried by words, we can see an algebra unfol
 
 The aim of this project is to provide the resources to extend this algebra of words in any programming language and enable building domains and systems around the collection of domain words.
 
-Any cue represents a sequence of words. two cues may have same set of words. a cue's schildren can not be a cue with any words common in the first cue;
+Any cue represents a sequence of words. two cues may have same set of words. a cue's children can not be a cue with any words common in the first cue; this I shall refer to as the Cue exclusion principle and is quite important for UCL to work for defining not only context but also  a scope of computation.
 
 The resolution can be used as a regular word in the left operations  and thus the algebra creates all the resolutions in the domain or subject matter.
 
